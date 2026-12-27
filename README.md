@@ -64,6 +64,7 @@ Cada repositorio documenta el problema que resuelve, su arquitectura, capturas o
 
 - **Correo:** [jm0760195@gmail.com](mailto:jm0760195@gmail.com)
 - **Teléfono:** +506 8599-2849
+- **LinkedIn:** [linkedin.com/in/rámses-aguilar-monge-00b4551ba](https://www.linkedin.com/in/r%C3%A1mses-aguilar-monge-00b4551ba)
 - **Ubicación:** Cartago, Costa Rica
 
 ---
