@@ -60,4 +60,12 @@ Cada repositorio documenta el problema que resuelve, su arquitectura, capturas o
 
 ---
 
+## Contacto
+
+- **Correo:** [jm0760195@gmail.com](mailto:jm0760195@gmail.com)
+- **Teléfono:** +506 8599-2849
+- **Ubicación:** Cartago, Costa Rica
+
+---
+
 <sub>Perfil de [Ramses573](https://github.com/Ramses573) · Cartago, Costa Rica · Portafolio de 8 proyectos públicos.</sub>
